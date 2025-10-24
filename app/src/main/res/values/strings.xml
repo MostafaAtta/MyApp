@@ -1,24 +1,40 @@
 <resources>
-    <string name="app_name">My App</string>
-
-
-    <string name="hint_email">Email</string>
-    <string name="hint_password">Password</string>
-    <string name="hint_name">Full name</string>
-    <string name="btn_login">LOGIN</string>
-    <string name="btn_register">REGISTER</string>
-
-    <string name="btn_link_to_register">Not a member? Sign up now.</string>
-    <string name="btn_link_to_login">Already registred! Login Me.</string>
-
-
-    <string name="email">Email</string>
-    <string name="password">Password</string>
-    <string name="newUser">Not a Member yet? Sign Up here.</string>
-    <string name="fullName">Full Name</string>
-    <string name="login_activity_title">Login</string>
-    <string name="register_activity_title">Register</string>
-    <string name="main_activity_title">Main</string>
-    <string name="action_settings">Setting</string>
-    <string name="action_logout">Logout</string>
+    <string name="app_name">Expense Tracker</string>
+    
+    <!-- App Name -->
+    <string name="expense_tracker">Expense Tracker</string>
+    
+    <!-- Onboarding -->
+    <string name="welcome_title">Smart Expense Tracker</string>
+    <string name="welcome_subtitle">Track your expenses automatically with voice and SMS</string>
+    
+    <!-- Dashboard -->
+    <string name="dashboard">Dashboard</string>
+    <string name="this_month">This Month</string>
+    <string name="recent_transactions">Recent Transactions</string>
+    <string name="no_expenses">No expenses yet</string>
+    <string name="add_first_expense">Tap + to add your first expense</string>
+    
+    <!-- Add/Edit Expense -->
+    <string name="add_expense">Add Expense</string>
+    <string name="edit_expense">Edit Expense</string>
+    <string name="amount">Amount</string>
+    <string name="category">Category</string>
+    <string name="account">Account</string>
+    <string name="description">Description</string>
+    <string name="merchant">Merchant</string>
+    <string name="save_expense">Save Expense</string>
+    
+    <!-- Drafts -->
+    <string name="drafts">Drafts</string>
+    <string name="draft_expenses">Draft Expenses</string>
+    <string name="no_drafts">No draft expenses</string>
+    
+    <!-- Categories -->
+    <string name="categories">Categories</string>
+    <string name="add_category">Add Category</string>
+    
+    <!-- Accounts -->
+    <string name="accounts">Accounts</string>
+    <string name="add_account">Add Account</string>
 </resources>
