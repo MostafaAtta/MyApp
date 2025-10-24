@@ -1,24 +1,81 @@
 <resources>
-    <string name="app_name">My App</string>
-
-
-    <string name="hint_email">Email</string>
-    <string name="hint_password">Password</string>
-    <string name="hint_name">Full name</string>
-    <string name="btn_login">LOGIN</string>
-    <string name="btn_register">REGISTER</string>
-
-    <string name="btn_link_to_register">Not a member? Sign up now.</string>
-    <string name="btn_link_to_login">Already registred! Login Me.</string>
-
-
-    <string name="email">Email</string>
-    <string name="password">Password</string>
-    <string name="newUser">Not a Member yet? Sign Up here.</string>
-    <string name="fullName">Full Name</string>
-    <string name="login_activity_title">Login</string>
-    <string name="register_activity_title">Register</string>
-    <string name="main_activity_title">Main</string>
-    <string name="action_settings">Setting</string>
-    <string name="action_logout">Logout</string>
+    <string name="app_name">Expense Tracker</string>
+    
+    <!-- Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_add_expense">Add Expense</string>
+    <string name="nav_categories">Categories</string>
+    <string name="nav_accounts">Accounts</string>
+    <string name="nav_drafts">Drafts</string>
+    <string name="nav_settings">Settings</string>
+    
+    <!-- Dashboard -->
+    <string name="dashboard_title">Expense Tracker</string>
+    <string name="total_spent">Total Spent</string>
+    <string name="draft_expenses">Draft Expenses</string>
+    <string name="recent_expenses">Recent Expenses</string>
+    <string name="monthly_breakdown">Monthly Breakdown</string>
+    
+    <!-- Add Expense -->
+    <string name="add_expense_title">Add Expense</string>
+    <string name="voice_input">Voice Input</string>
+    <string name="amount">Amount</string>
+    <string name="category">Category</string>
+    <string name="account">Account</string>
+    <string name="description">Description</string>
+    <string name="merchant">Merchant (Optional)</string>
+    <string name="date">Date</string>
+    <string name="save_expense">Save Expense</string>
+    
+    <!-- Voice Input -->
+    <string name="tap_to_speak">Tap to speak</string>
+    <string name="listening">Listening...</string>
+    
+    <!-- Categories -->
+    <string name="categories_title">Categories</string>
+    <string name="add_category">Add Category</string>
+    <string name="edit_category">Edit Category</string>
+    <string name="delete_category">Delete Category</string>
+    
+    <!-- Accounts -->
+    <string name="accounts_title">Accounts</string>
+    <string name="add_account">Add Account</string>
+    <string name="edit_account">Edit Account</string>
+    <string name="delete_account">Delete Account</string>
+    
+    <!-- Drafts -->
+    <string name="drafts_title">Draft Expenses</string>
+    <string name="no_drafts">No draft expenses</string>
+    <string name="drafts_description">Draft expenses from SMS will appear here</string>
+    <string name="confirm_draft">Confirm</string>
+    <string name="edit_draft">Edit</string>
+    <string name="delete_draft">Delete</string>
+    
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="permissions">Permissions</string>
+    <string name="microphone">Microphone</string>
+    <string name="microphone_description">For voice input</string>
+    <string name="sms">SMS</string>
+    <string name="sms_description">For automatic expense detection</string>
+    <string name="data_management">Data Management</string>
+    <string name="export_data">Export Data</string>
+    <string name="export_data_description">Export expenses to CSV</string>
+    <string name="clear_all_data">Clear All Data</string>
+    <string name="clear_all_data_description">Delete all expenses and settings</string>
+    <string name="about">About</string>
+    <string name="version">Version</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="privacy_policy_description">View our privacy policy</string>
+    
+    <!-- Common -->
+    <string name="back">Back</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm">Confirm</string>
+    <string name="default">Default</string>
+    <string name="error">Error</string>
+    <string name="success">Success</string>
 </resources>
